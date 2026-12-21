@@ -32,10 +32,9 @@ Projekt się rozwija więc przeczytaj changelog'a ( co jakiś czas dodajemy nowe
 https://github.com/JanuszSpiewa/Archiwum-Polskiego-Phreakingu/blob/master/changelog
 
 
-Przekaż drobną kwote aby wspomóc rozwój projektu:
+Jeśli chciałbyś wspomóc projekt to postaw mi wirtualną kawe w serwisie Ko-Fi
 
-
-BTC: 1Je91dUNDoA1p7oNhD64hwy85S14uuUo9Z
+https://ko-fi.com/januszspiewa
  
  
 Materiały prosze podsyłać na adres: archiwum.polskiego.phreakingu@gmail.com
