@@ -37,7 +37,8 @@ Jeśli chciałbyś wspomóc projekt to postaw mi wirtualną kawe w serwisie Ko-F
 https://ko-fi.com/januszspiewa
  
  
-Materiały prosze podsyłać na adres: archiwum.polskiego.phreakingu@gmail.com
+Materiały prosze podsyłać na adres: 	januszspiewagames (at) gmail.com
+
 
 Uruchomiłem kanał irc poświęcony phreakingowi  a raczej rozmową o "starych czasach"
 
