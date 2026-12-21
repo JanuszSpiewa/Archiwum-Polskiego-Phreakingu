@@ -34,7 +34,7 @@ https://github.com/JanuszSpiewa/Archiwum-Polskiego-Phreakingu/blob/master/change
 
 Jeśli chciałbyś wspomóc projekt to postaw mi wirtualną kawe w serwisie Ko-Fi
 
-https://ko-fi.com/januszspiewa
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C1C4GP7EV)
  
  
 Materiały prosze podsyłać na adres: 	januszspiewagames (at) gmail.com
