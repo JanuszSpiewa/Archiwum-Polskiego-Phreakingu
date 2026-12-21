@@ -1,76 +1,42 @@
-# Archiwum-Polskiego-Phreakingu
-Archuiwum Polskiego phreakingu to projekt który ma na celu zachowanie dla potomnych roznych informacji o tym jak w latach 90 po upadku
-komunizmu w Polsce dzwonili za darmo  i dlaczego nie raz w budce nie było automatu :)
+# Archiwum Polskiego Phreakingu
 
-Wyszukiwarka Automatów:
+Pamiętasz głos zegarynki, pisk modemu albo komunikat „Nie ma takiego numeru”? W tym archiwum możesz ich znów posłuchać.
 
-http://www.publitel.pl/
-
-Reportaż TVN24 na temat phreaku w naszym kraju:
-
-Część 1:
-https://www.youtube.com/watch?v=j7DEmiHjg8U 
-
-Część 2:
-https://www.youtube.com/watch?v=tT-lzIDM654ę
-
-Część 3
-https://www.youtube.com/watch?v=0LWxWJqXTbY
-
-Częsć 4:
-https://www.youtube.com/watch?v=MPWvyeJImfI
-
-Częsć 5:
-https://www.youtube.com/watch?v=Umz5yUJA4Nk
-
-Michał "vari" Jonakowski Sygnał czasu
-
-https://github.com/JanuszSpiewa/Archiwum-Polskiego-Phreakingu/blob/master/Michal_Jonakowski_Sygnal_Czasu%20(edytowany%20przez%20k4be).pdf
+Zbieramy teksty, zdjęcia i nagrania dokumentujące polską scenę phreakerską i historię telefonii, zwłaszcza w latach 90. XX wieku. Zachowujemy też opowieści o tym, jak dzwoniono za darmo i dlaczego czasem w budce telefonicznej brakowało aparatu. :)
 
 ## 📞 Archiwum nagrań telefonicznych
 
 ### 📁 Zbiory archiwalne
 
-- [Dawne centrale telefoniczne](https://drive.google.com/drive/folders/1dB4RHEPf-SGisNBL_WixpyTojVGo3GsC) – archiwalne nagrania central telefonicznych zgromadzone na Dysku Google.
-
-- [Telesfor](https://drive.google.com/file/d/1ZdpgWVTiAIWheYuPS7jUAv-FgaqqSmHz/view) – archiwum do pobrania w formacie ZIP.
+- [Dawne centrale telefoniczne](https://drive.google.com/drive/folders/1dB4RHEPf-SGisNBL_WixpyTojVGo3GsC) – folder z archiwalnymi nagraniami na Dysku Google.
+- [Telesfor](https://drive.google.com/file/d/1ZdpgWVTiAIWheYuPS7jUAv-FgaqqSmHz/view) – archiwum ZIP na Dysku Google. W repozytorium znajdziesz też plik [telesfor.zip](./telesfor.zip).
 
 ### 🔊 Nagrania Pixeldash
 
-- [Dźwięki central i połączenia testowe](https://pixeldash.pl/calls/test-calls/) – nagrania połączeń testowych, testy echa Asterisk oraz historyczne komunikaty central TP.
+Kolekcję [Pixeldash](https://pixeldash.pl/calls/) tworzą Dash i Telefoniarze Community.
 
-- [Zapowiedzi i usługi automatyczne operatorów](https://pixeldash.pl/calls/operators/) – komunikaty sieciowe, informacje o saldzie konta, kosztach połączeń i błędnie wybranych numerach.
+- [Dźwięki central i połączenia testowe](https://pixeldash.pl/calls/test-calls/) – test echa w systemie Asterisk i komunikat TP „Nie ma takiego numeru”.
+- [Zapowiedzi i usługi automatyczne operatorów](https://pixeldash.pl/calls/operators/) – informacje o saldzie konta, cenie połączenia i błędnie wybranym numerze.
+- [Infolinie i biura obsługi](https://pixeldash.pl/calls/infolinie/) – Błękitna Linia TP, menu głosowe Orange i zapowiedzi odtwarzane po godzinach pracy.
+- [Poczta głosowa](https://pixeldash.pl/calls/mailboxes/) – powitania, pierwsza konfiguracja skrzynki w Play i nagrania z Orange w jakości HD Voice.
+- [Muzyka podczas oczekiwania na połączenie](https://pixeldash.pl/calls/hold-music/) – „Opus No. 1” znany z central Cisco oraz melodie z FCN i HaloNet.
+- [Nagrania z zagranicy](https://pixeldash.pl/calls/othercountries/) – zapowiedzi z Austrii, Francji i Holandii oraz amerykańskie odpowiedniki zegarynki.
+- [Inne nagrania](https://pixeldash.pl/calls/pozostale/) – zegarynka, sygnały faksu i dźwięk modemu nawiązującego połączenie z internetem przez linię telefoniczną.
 
-- [Infolinie i biura obsługi](https://pixeldash.pl/calls/infolinie/) – nagrania systemów IVR, automatycznych biur obsługi klienta oraz historycznej Błękitnej Linii TP.
+## 📺 Reportaż TVN24 o polskim phreakingu
 
-- [Poczta głosowa](https://pixeldash.pl/calls/mailboxes/) – powitania, konfiguracja skrzynek pocztowych i komunikaty różnych operatorów telekomunikacyjnych.
+[Część 1](https://www.youtube.com/watch?v=j7DEmiHjg8U) · [Część 2](https://www.youtube.com/watch?v=tT-lzIDM654) · [Część 3](https://www.youtube.com/watch?v=0LWxWJqXTbY) · [Część 4](https://www.youtube.com/watch?v=MPWvyeJImfI) · [Część 5](https://www.youtube.com/watch?v=Umz5yUJA4Nk)
 
-- [Muzyka podczas oczekiwania na połączenie](https://pixeldash.pl/calls/hold-music/) – kolekcja melodii odtwarzanych przez centrale telefoniczne i infolinie, w tym słynny Cisco Opus No. 1.
+## 📚 Teksty, zdjęcia i dawne serwisy
 
-- [Nagrania z zagranicy](https://pixeldash.pl/calls/othercountries/) – komunikaty zagranicznych operatorów, zapowiedzi central telefonicznych oraz telefoniczne serwisy czasu.
+- [Sygnał czasu](./Michal_Jonakowski_Sygnal_Czasu%20%28edytowany%20przez%20k4be%29.pdf) – tekst Michała „vari” Jonakowskiego w wersji opracowanej przez k4be (PDF).
+- [Galeria zdjęć](./photo/) – fotografie zebrane w repozytorium.
+- [PubliTEL](https://publitel.pl/) – dawny adres wyszukiwarki automatów telefonicznych. Dziś pod tą domeną działa baza infolinii.
 
-- [Inne nagrania](https://pixeldash.pl/calls/pozostale/) – sygnały faksu, połączenia modemowe Dial-Up, zegarynka, błędy połączeń i automatyczne systemy weryfikacji telefonicznej.
+## 🤝 Jak pomóc w tworzeniu archiwum?
 
----
+Masz stare nagranie, zdjęcie budki telefonicznej albo tekst, którego tu brakuje? Napisz na adres `januszspiewagames (at) gmail.com`. Jeśli pamiętasz, skąd pochodzi materiał i kiedy powstał, dołącz krótką informację.
 
-**Źródło:** [Pixeldash – Archiwum nagrań telekomunikacyjnych](https://pixeldash.pl/calls/)
+W [historii zmian](./changelog) sprawdzisz, co ostatnio trafiło do archiwum. Możesz też [postawić mi wirtualną kawę na Ko-fi](https://ko-fi.com/C1C4GP7EV).
 
-**Autorzy zbioru Pixeldash:** Dash i Telefoniarze Community.
-
-Projekt się rozwija więc przeczytaj changelog'a ( co jakiś czas dodajemy nowe materiały które zdobyliśmy albo ktoś nam podesłał)
-
-https://github.com/JanuszSpiewa/Archiwum-Polskiego-Phreakingu/blob/master/changelog
-
-
-Jeśli chciałbyś wspomóc projekt to postaw mi wirtualną kawe w serwisie Ko-Fi
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C1C4GP7EV)
- 
- 
-Materiały prosze podsyłać na adres: 	januszspiewagames (at) gmail.com
-
-
-
- 
-Za pomoc przy repozytorium dziękuje Piątkosi: http://piatkosia.k4be.pl/wordpress
- 
+Dziękuję [Piątkosi](https://piatkosia.k4be.pl/wordpress) za pomoc przy tworzeniu repozytorium.
