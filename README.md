@@ -37,6 +37,6 @@ Kolekcję [Pixeldash](https://pixeldash.pl/calls/) tworzą Dash i Telefoniarze C
 
 Masz stare nagranie, zdjęcie budki telefonicznej albo tekst, którego tu brakuje? Napisz na adres `januszspiewagames (at) gmail.com`. Jeśli pamiętasz, skąd pochodzi materiał i kiedy powstał, dołącz krótką informację.
 
-W [historii zmian](./changelog) sprawdzisz, co ostatnio trafiło do archiwum. Możesz też [postawić mi wirtualną kawę na Ko-fi](https://ko-fi.com/C1C4GP7EV).
+W [historii zmian](./changelog.md) sprawdzisz, co ostatnio trafiło do archiwum. Możesz też [postawić mi wirtualną kawę na Ko-fi](https://ko-fi.com/C1C4GP7EV).
 
 Dziękuję [Piątkosi](https://piatkosia.k4be.pl/wordpress) za pomoc przy tworzeniu repozytorium.
