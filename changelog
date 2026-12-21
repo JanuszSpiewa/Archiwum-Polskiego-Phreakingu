@@ -1,32 +1,43 @@
-23.04.2018 Rozpoczęczęcie pisania changeloga
+# Historia zmian – Archiwum Polskiego Phreakingu
 
-23.04.2018 Dodano 3 pliki pdf :
- 
- -instrukcja monazu wkładki używanej w szafach i zamka abloy
- 
- -schemat polożenia i podłaczenia szaf ( Podeslal P.Marek z Wrocławia dzięki !! )
- 
- -schemat szafy kablowej SK1600A-AT
- 
- 23.04.2018 Dodano zdjęcia kart magnetycznych:
- 
- https://github.com/JanuszSpiewa/Archiwum-Polskiego-Phreakingu/tree/master/photo
+## 21.12.2026 – Powrót po ponad sześciu latach
 
-16.06.2108 Dodano licencje do repozytorium (GNU GPL)
+- Do archiwum trafił [FAQ Telesfor](./telesfor.zip) znaleziony w [katalogu Pixeldash](https://pixeldash.pl/calls/linki/).
+- W [README](./README.md) dodano sekcję „Archiwum nagrań telefonicznych”. Zawiera odsyłacze do dwóch zbiorów na Dysku Google i siedmiu działów Pixeldash, m.in. z nagraniami central, infolinii i poczty głosowej.
 
-19.06.2018 Dodano d666faq (PHREAK IN POLAND - Manual do Centrali, Pagery, Kartonowce, Blokada antypajeczarska, Skaning numerow, ChipKarty i central's programing)
- 
- oraz DHS FAQ 0.5 ( Phreak - Co to jest phreakering, Karty magnetyczne, Budki telefoniczne na zetony)
+## 18.05.2020 – Ulotki i kalendarzyk TP SA
 
-11.07.2018 Dodano zdjęcie wnętrzność słupka telefonicznego.
+- Do [galerii](./photo/) dodano zdjęcia [ulotek](./photo/Ulotki.jpg) i obu stron kalendarzyka Telekomunikacji Polskiej ([przód](./photo/kalendarzyk_przod.jpg) i [tył](./photo/kalendarzyk_tyl.jpg)).
 
-14.08.2018 Dodano zdjęcia żetonu "A" ktore czasami połykał bez  dawania mozliwosci polaczenia tzw "Zetonowiec" firmy Telkom Telos
+## 23.10.2018 – Kanał IRC i „Sygnał czasu”
 
-23.10.2018 Zarejstrowałem kanał w sieci irc #phreaking wiecej info w readme.md
+- Zarejestrowano kanał `#phreaking` w sieci IRC.
+- Dodano zin [„Sygnał czasu”](./Michal_Jonakowski_Sygnal_Czasu%20%28edytowany%20przez%20k4be%29.pdf) Michała „Vari” Jonakowskiego w wersji opracowanej przez k4be.
 
-23.10.2018 Dodałem zin Michała "Vari" Jonakowskiego  Sygnał czasu (edytowany przez k4be)
+## 14.08.2018 – Żeton telefoniczny „A”
 
-18.05.2020 Dodalem zdjęcia ulotek i kalendarzyka z tpsa do folderu "photos"
+- Dodano zdjęcia [awersu](./photo/Zeton%20A%28awers%29.JPG) i [rewersu](./photo/Zeton%20A%20%28rewers%29.JPG) żetonu „A”. Zdarzało się, że żetonowiec firmy Telkom Telos „połykał” taki żeton, choć nie doszło do połączenia.
 
-21.12.2026 Po ponad 6 latach aktualizacja : dodalem faq telesfor znaleziony w https://pixeldash.pl/calls/linki/ oraz dodalem ciekawe linki równiez znalezione na tej stronie 
+## 11.07.2018 – Słupek telefoniczny
 
+- Dodano [zdjęcie wnętrza słupka telefonicznego TP SA](./photo/slupek_tpsa_wnetrznosci.JPG).
+
+## 19.06.2018 – Dwa archiwalne pliki FAQ
+
+- [D666FAQ.TXT](./D666FAQ.TXT) – „Phreak in Poland”, tekst o programowaniu central telefonicznych, pagerach, kartonowcach, blokadach antypajęczarskich, skanowaniu numerów i kartach chipowych.
+- [DHS1FAQ.TXT](./DHS1FAQ.TXT) – „DHS FAQ” w wersji 0.5, wprowadzenie do phreakingu z opisami kart magnetycznych i automatów na żetony.
+
+## 16.06.2018 – Licencja
+
+- W repozytorium zamieszczono [tekst licencji GNU GPL w wersji 2](./LICENSE).
+
+## 23.04.2018 – Początek historii zmian
+
+- Rozpoczęto prowadzenie dziennika zmian.
+- Do [galerii](./photo/) trafiły zdjęcia magnetycznych kart telefonicznych.
+
+### Dokumentacja techniczna (3 pliki PDF)
+
+- [Instrukcja montażu wkładki i zamka Abloy w szafach kablowych](./montaz_wkladki%20i%20zamka%20abloy.pdf.pdf)
+- [Schemat rozmieszczenia i podłączenia szaf](./schemat%20rozmieszczenia%20i%20pod%C5%82aczenia%20szaf.pdf.pdf) – dziękujemy panu Markowi z Wrocławia za przesłanie materiału.
+- [Schemat szafy kablowej SK1600A-AT](./szafa_kablowa.pdf.pdf)
